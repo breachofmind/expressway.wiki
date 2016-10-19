@@ -25,7 +25,7 @@ npm install generator-expressway -g
 ```
 Create a directory for your project to live, such as `/Sites/myApp`. Navigate to that directory and run the generator:
 ```bash
-yo expressway
+yo expressway myApp
 ```
 Follow the prompts and __bam__, you automagically have everything you need to get started.
 
