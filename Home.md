@@ -3,14 +3,16 @@ __Expressway__ is an MVC microframework developed for [Node.js](https://nodejs.o
 
 Some key features:
 - Express.js fantastic webserver
-- MongoDB Database and Mongoose ORM
+- MongoDB Database and `Mongoose` ORM
+- MySQL Database and `Sequelize` ORM
+- IoC (Inversion of Control) dependency injection
 - Controllers and parameter binding
 - Controller-wide and route Middleware
 - Smart response rendering
 - JSON REST-based API with basic CRUD (if you want it)
 - Range-based pagination in JSON API
-- Basic User authentication via Passport
-- Session Storage with Mongo-connect
+- Basic User authentication via `Passport`
+- Session Storage with `mongo-connect` or `mysql-connect`
 - Fully customizable provider modules, perfect for extensions
 - CSV to JSON database seeding
 - CLI utility for custom actions
