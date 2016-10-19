@@ -1,4 +1,3 @@
-# Expressway for Node.js
 __Expressway__ is an MVC microframework developed for [Node.js](https://nodejs.org) and [Express](https://expressjs.com/), heavily inspired by Taylor Otwell's [Laravel 5](https://github.com/laravel/laravel) for PHP. Though originally developed as a quick [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) for one-off short-deadline projects, it has since grown to be a modular and extensible framework.
 
 Some key features:
